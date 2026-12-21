@@ -1,0 +1,41 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#100B1B" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp" android:gravity="center_horizontal">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="PURPLE WAVE" android:textColor="#D8C1FF" android:textSize="27sp"
+            android:textStyle="bold" android:letterSpacing="0.12" android:layout_marginTop="26dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Твоя музыка. Твоя волна." android:textColor="#A99ABF"
+            android:textSize="14sp" android:layout_marginTop="8dp"/>
+        <FrameLayout android:layout_width="230dp" android:layout_height="230dp"
+            android:layout_marginTop="44dp" android:background="@drawable/album_placeholder">
+            <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+                android:gravity="center" android:text="♫" android:textColor="#FFFFFF"
+                android:textSize="100sp"/>
+        </FrameLayout>
+        <TextView android:id="@+id/songTitle" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Ничего не выбрано"
+            android:textColor="#FFFFFF" android:textSize="21sp" android:textStyle="bold"
+            android:gravity="center" android:layout_marginTop="28dp"/>
+        <TextView android:id="@+id/songSubtitle" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Выбери аудиофайл на устройстве"
+            android:textColor="#A99ABF" android:textSize="14sp" android:gravity="center"
+            android:layout_marginTop="7dp"/>
+        <SeekBar android:id="@+id/progress" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="24dp"
+            android:progressTint="#B78AFF" android:thumbTint="#E2D0FF"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center" android:orientation="horizontal" android:layout_marginTop="12dp">
+            <Button android:id="@+id/chooseButton" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Выбрать музыку"/>
+            <Button android:id="@+id/playButton" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="▶" android:layout_marginStart="12dp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/statusText" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Поддерживается воспроизведение аудиофайлов"
+            android:textColor="#847696" android:textSize="12sp" android:gravity="center"
+            android:layout_marginTop="26dp"/>
+    </LinearLayout>
+</ScrollView>

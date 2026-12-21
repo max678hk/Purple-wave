@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.PurpleWave" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#9B5CFF</item>
+        <item name="colorPrimaryVariant">#7138C8</item>
+        <item name="colorSecondary">#C5A3FF</item>
+        <item name="android:statusBarColor">#100B1B</item>
+        <item name="android:navigationBarColor">#100B1B</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
